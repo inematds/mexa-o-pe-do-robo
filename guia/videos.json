@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "FwGuNprbJkQ",
+   "titulo": "Onde está o motor do pé deste robô? #shorts",
+   "data": "2026-12-23",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "DlyyVSypdPU",
+   "titulo": "Onde está o motor do pé deste robô? Não é no tornozelo",
+   "data": "2026-12-23",
+   "canal": "",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  }
+ ]
+}
