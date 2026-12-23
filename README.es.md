@@ -10,6 +10,9 @@ Mueve el pie del robot es un simulador gratuito que muestra cómo un robot human
 
 📖 **Guía de uso:** https://inematds.github.io/mexa-o-pe-do-robo/guia/es/ · 🕹️ **Simulador:** https://inematds.github.io/mexa-o-pe-do-robo/kit/?lang=es · 🛠️ **Construir desde cero:** [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
+- 🎬 Video: [¿Dónde está el motor del pie de este robot? No está en el tobillo](https://www.youtube.com/watch?v=DlyyVSypdPU) (1 min 50 s, en portugués)
+- 🎬 Video: [¿Dónde está el motor del pie de este robot?](https://www.youtube.com/watch?v=FwGuNprbJkQ) (Short, 44 s, en portugués)
+
 **Instrucciones para pegar en tu IA (Claude Code o Codex):**
 
 ```text

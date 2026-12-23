@@ -10,6 +10,9 @@ Move the robot's foot is a free simulator that shows how a humanoid robot tilts 
 
 📖 **User guide** https://inematds.github.io/mexa-o-pe-do-robo/guia/en/ · 🕹️ **Simulator** https://inematds.github.io/mexa-o-pe-do-robo/kit/?lang=en · 🛠️ **Build it from scratch** [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
+- 🎬 Video: [Where’s the motor for this robot’s foot? It’s not in the ankle](https://www.youtube.com/watch?v=DlyyVSypdPU) (1 min 50 s, in Portuguese)
+- 🎬 Video: [Where’s the motor for this robot’s foot?](https://www.youtube.com/watch?v=FwGuNprbJkQ) (Short, 44 s, in Portuguese)
+
 **Prompt to paste into your AI assistant (Claude Code or Codex)**
 
 ```text

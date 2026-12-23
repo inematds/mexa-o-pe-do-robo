@@ -10,6 +10,9 @@ Mexa o pé do robô é um simulador grátis que mostra como um robô humanoide i
 
 📖 **Guia de uso:** https://inematds.github.io/mexa-o-pe-do-robo/guia/ · 🕹️ **Simulador:** https://inematds.github.io/mexa-o-pe-do-robo/kit/ · 🛠️ **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
 
+- 🎬 Vídeo: [Onde está o motor do pé deste robô? Não é no tornozelo](https://www.youtube.com/watch?v=DlyyVSypdPU) (1 min 50 s)
+- 🎬 Vídeo: [Onde está o motor do pé deste robô?](https://www.youtube.com/watch?v=FwGuNprbJkQ) (Short, 44 s)
+
 **Pedido para colar na sua IA (Claude Code ou Codex):**
 
 ```text
