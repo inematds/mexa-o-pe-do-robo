@@ -289,6 +289,9 @@
 .poses .pose{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
 .poses .pose.on{opacity:1}
 .falas{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px;font-weight:600}
+/* legendas legíveis antes da hora */
+.scan .falas li[data-at]{opacity:.6}.scan .falas li[data-at].on{opacity:1}
+.manchete .l:last-child{color:var(--amb)}
 .falas li{padding:7px 10px;border-left:3px solid #FACC15}
 .q-img{margin-bottom:14px}
 </style>
@@ -323,7 +326,7 @@
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. Abre no navegador, no celular ou no computador.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sem instalar nada e sem saber programar.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>10 de 10 testes da conta do robô passando.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>11 de 11 testes da conta do robô passando.</span></li>
 </ul>
 </div>
 <figure class="f1"><img alt="Perna de um robô humanoide em close, com os motores no alto da canela" height="733" src="assets/hero.jpg" width="1100"/></figure>
@@ -533,8 +536,8 @@
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Use o <a href="../kit/">simulador no navegador</a>. Ele é o kit inteiro.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador, porque não precisa. O repositório é <a href="https://github.com/inematds/mexa-o-pe-do-robo" target="_blank" rel="noopener">github.com/inematds/mexa-o-pe-do-robo</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/mexa-o-pe-do-robo/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/mexa-o-pe-do-robo/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador, porque não precisa. O endereço do projeto, com todos os arquivos, é <a href="https://github.com/inematds/mexa-o-pe-do-robo" target="_blank" rel="noopener">github.com/inematds/mexa-o-pe-do-robo</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos estão no <a href="https://github.com/inematds/mexa-o-pe-do-robo/blob/main/README.md" target="_blank" rel="noopener">README</a>, a folha de instruções do projeto. Para montar do zero, veja o <a href="https://github.com/inematds/mexa-o-pe-do-robo/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>, o passo a passo completo.</p></div>
 </div>
 </div></div></section>
 
@@ -549,9 +552,9 @@
 <p class="kicker">Medido</p>
 <h2>Conferido nos testes e na fonte</h2>
 <div class="numeros">
-<div class="numero"><b>10 de 10</b><span>testes automáticos passando em 22/12/2026. Um deles confere que a haste nunca muda de tamanho.</span></div>
+<div class="numero"><b>11 de 11</b><span>testes automáticos passando em 22/12/2026. Um deles confere que a haste nunca muda de tamanho.</span></div>
 <div class="numero"><b>961</b><span>combinações dos dois motores testadas. O pé tem resposta em todas.</span></div>
-<div class="numero"><b>50% e 50%</b><span>é como os dois motores dividem a carga na ponta do pé, neste modelo.</span></div>
+<div class="numero"><b>50% e 50%</b><span>é como os dois motores dividem a carga na ponta com o pé reto, neste modelo. Inclinou o pé, a divisão muda.</span></div>
 <div class="numero"><b>2025</b><span>é o ano do levantamento que lista os robôs com esse tornozelo.</span></div>
 </div>
 <p class="sub fonte">Fontes: <a href="https://humanoid.guide/parallel-ankle-mechanisms-humanoid-robots/" target="_blank" rel="noopener">Humanoid Guide</a> e o <a href="https://arxiv.org/pdf/2509.16469" target="_blank" rel="noopener">estudo de 2025</a> citado por ele, os dois em inglês. Testes: pasta tests do kit.</p>

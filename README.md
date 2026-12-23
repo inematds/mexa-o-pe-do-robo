@@ -27,7 +27,7 @@ Não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit, rode os
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
 | 1 | Baixar | `git clone https://github.com/inematds/mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
-| 2 | Conferir a conta | `node --test tests/tornozelo.test.js` → 10 testes passando | ⚙️ |
+| 2 | Conferir a conta | `node --test tests/tornozelo.test.js` → 11 testes passando | ⚙️ |
 | 3 | Abrir | abrir `kit/index.html` no navegador (não precisa de servidor) | 🧠 |
 | 4 | Experimentar | mudar uma medida em `G`, no `kit/tornozelo.js`, e recarregar a página | 🧠 |
 | 5 | Publicar | `git push` → o GitHub Pages publica sozinho (`.github/workflows/pages.yml`) | ⚙️ |
@@ -42,7 +42,7 @@ Para usar: nenhum pré-requisito além do navegador. Para os testes: Node 18 ou 
 | `kit/simulador.js` | o desenho em 3D no canvas, os controles, o desafio e as demonstrações |
 | `kit/textos.js` | os textos em PT, EN e ES |
 | `kit/index.html` | a página |
-| `tests/tornozelo.test.js` | 10 testes: pé reto, ponta, lado, espelho, ida e volta, 961 combinações, haste rígida, divisão da carga e peso |
+| `tests/tornozelo.test.js` | 11 testes: pé reto, ponta, lado, espelho, ida e volta, 961 combinações, haste rígida, divisão da carga (pé reto e inclinado) e peso |
 
 **Endereços prontos** (`kit/index.html?…`): `lang=pt|en|es` · `modo=serial` · `a=25&b=-25` (graus dos motores) · `vista=iso|frente|lado` · `demo=ponta|lado|mistura|rampa|serial` · `desafio=1` (começa) ou `2` (resposta) · `limpo=1` (só o desenho) · `frase=0` · `rotulo=0`.
 

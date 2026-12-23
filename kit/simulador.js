@@ -128,7 +128,8 @@
     if (S.serial) return X.fSerial;
     if (Math.abs(S.a) < 3 && Math.abs(S.b) < 3) return X.fParado;
     if (Math.abs(L) < 1.5) return P > 0 ? X.fEmpurra : X.fPuxa;
-    if (Math.abs(P) < 2) return X.fOposto;
+    if (Math.abs(S.a) < 3 || Math.abs(S.b) < 3) return X.fUm;
+    if (S.a * S.b < 0 && Math.abs(P) < 2) return X.fOposto;
     return X.fMistura;
   }
   function barra(nome, v, max, txt, cor) { return '<div class="barra"><span>' + nome + '</span><span><i style="width:' + Math.max(1, v / max * 100).toFixed(1) + '%;background:' + cor + '"></i></span><b>' + txt + '</b></div>'; }
@@ -143,7 +144,7 @@
     $('mP').setAttribute('aria-pressed', !S.serial); $('mS').setAttribute('aria-pressed', S.serial);
     var is = T.inerciaMotores(1, true), ip = T.inerciaMotores(1, false);
     $('peso').innerHTML = barra(X.paralelo, ip, is, Math.round(ip / is * 100) + '%', S.serial ? '#4b5563' : '#5eead4') + barra(X.serial, is, is, '100%', S.serial ? '#FACC15' : '#4b5563');
-    var e = S.serial ? [1, 0] : T.esforco(0, 0, 1, 0), s = Math.abs(e[0]) + Math.abs(e[1]);
+    var e = S.serial ? [1, 0] : T.esforco(p.ponta, p.lado, 1, 0), s = Math.abs(e[0]) + Math.abs(e[1]);
     $('forca').innerHTML = barra(S.serial ? X.motorPonta : X.motor + ' A', Math.abs(e[0]) / s, 1, Math.round(Math.abs(e[0]) / s * 100) + '%', CA) + barra(S.serial ? X.motorLado : X.motor + ' B', Math.abs(e[1]) / s, 1, Math.round(Math.abs(e[1]) / s * 100) + '%', CB);
     $('notaForca').textContent = S.serial ? X.forcaS : X.forcaP;
     $('frase').textContent = semFrase ? '' : fraseDe(p);

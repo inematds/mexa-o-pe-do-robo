@@ -289,6 +289,9 @@
 .poses .pose{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
 .poses .pose.on{opacity:1}
 .falas{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px;font-weight:600}
+/* legendas legíveis antes da hora */
+.scan .falas li[data-at]{opacity:.6}.scan .falas li[data-at].on{opacity:1}
+.manchete .l:last-child{color:var(--amb)}
 .falas li{padding:7px 10px;border-left:3px solid #FACC15}
 .q-img{margin-bottom:14px}
 </style>
@@ -310,23 +313,23 @@
 <div class="h-top">
 <h1>
 <span class="marcao"><span class="nm">Move the Robot’s Foot</span> <span class="esp">Humanoid robot ankle simulator</span></span><span class="vh">: </span>
-<span class="manchete"><span class="l">The robot’s foot moves.</span> <span class="l">Its motors sit higher.</span> <span class="l">Try it and see how.</span></span>
+<span class="manchete"><span class="l">The robot’s foot moves.</span> <span class="l">The motors are higher up.</span> <span class="l">Try it and see how.</span></span>
 </h1>
-<p class="lead">You see the robot plant its foot at an angle and stay upright. How does it do that? The secret is in the shin. Two motors push and pull two rods to move the foot. Turn the motors in the simulator and watch the foot move right away.</p>
+<p class="lead">You see the robot take an awkward step and stay upright. How does it do that? The secret is in the shin. Two motors push and pull two rods to move the foot. In the simulator, you turn the motors and see the foot move right away.</p>
 </div>
-<figure class="f2"><img alt="Move the Robot’s Foot banner showing a robot leg with two motors in the shin and two rods connected to the foot" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="Move the Robot’s Foot banner showing a robot leg with two motors in the shin and two rods connecting them to the foot" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="../../kit/?lang=en">Open the simulator</a>
 <a class="btn ghost" href="#comecar">Copy the prompt and get started</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free. Runs in your browser on your phone or computer.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free to use in your browser on a phone or computer.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No installation or coding skills needed.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>10 out of 10 tests of the robot’s math pass.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>The robot’s math passes 11 of 11 tests.</span></li>
 </ul>
 </div>
-<figure class="f1"><img alt="Close-up of a humanoid robot leg with motors at the top of the shin" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+<figure class="f1"><img alt="Close-up of a humanoid robot leg with the motors at the top of the shin" height="733" src="../assets/hero.jpg" width="1100"/></figure>
 </div></header>
 
 <main>
@@ -344,6 +347,8 @@
 <p class="sub">It's a way of setting up the foot. The ankle is just a hinge that can tilt in two directions. Two motors mounted side by side high on the shin work together to move it. That's where the name "parallel" comes from.</p>
 <p class="analogia"><b>Like in everyday life:</b> think of a puppet. Your hand moves above it, and the strings carry that motion down to the puppet's foot. The robot uses a rigid rod that can both pull and push.</p>
 </div></div></section>
+
+
 
 <section id="quem"><div class="wrap">
 <p class="kicker">Who it is for</p>
@@ -363,6 +368,8 @@
 <p class="usa">Use the comparison and the open-source code</p></article>
 </div>
 </div></section>
+
+
 
 <section id="passos"><div class="wrap">
 <figure class="largo topo-sec"><img alt="Banner showing six topics: motors in the shin, two rods, the toe, the sides of the foot, a lighter foot, and harder control" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
@@ -388,6 +395,8 @@
 </article>
 </div>
 </div></section>
+
+
 
 <section id="jeitos"><div class="wrap">
 <p class="kicker">The 3 movements</p>
@@ -446,6 +455,8 @@
 </div>
 </div></section>
 
+
+
 <section id="importantes"><div class="wrap">
 <p class="kicker">Important questions</p>
 <h2>Two questions the robot video leaves unanswered</h2>
@@ -491,6 +502,8 @@
 
 <!-- SEM-IA: o simulador é HTML e JavaScript puro; não chama IA nem API. -->
 
+
+
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you open the kit</p>
 <h2>What you need and what the kit doesn’t promise</h2>
@@ -514,33 +527,37 @@
 </div>
 </div></section>
 
+
+
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">In practice</p>
-<h2>Move the foot first. Then ask the AI to explain.</h2>
+<h2>Try it first. Then ask the AI to explain.</h2>
 <ol class="tres">
 <li><p><a href="../../kit/?lang=en">Open the simulator</a> and tap "Os dois empurram" and "Um empurra, outro puxa".</p></li>
-<li><p>Tap "Começar o desafio" and try to get the sole flat against the ramp. If you get stuck, tap "Mostrar a resposta".</p></li>
-<li><p>Want to dig deeper? Paste the prompt below into Claude Code or Codex. They’re AI tools that can read and run projects on your computer.</p></li>
+<li><p>Tap "Começar o desafio" and try to rest the bottom of the foot on the ramp. If you get stuck, tap "Mostrar a resposta".</p></li>
+<li><p>Want to go deeper? Paste the prompt below into Claude Code or Codex. These AI tools can read and run projects on your computer.</p></li>
 </ol>
 <div class="pedido">
 <div class="pedido-barra">
-<p>This text is for the AI. Just copy it.</p>
+<p>This prompt is for the AI. Just copy it.</p>
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the README and kit/tornozelo.js in the https://github.com/inematds/mexa-o-pe-do-robo repository. Explain in plain language how two motors in the robot’s shin move its foot. Use an example from everyday life. Wait for my approval before installing or changing anything. Once I give you the go-ahead, download the kit to a folder of mine, run the tests, and show me that they passed. Then help me try an experiment. Change the distance between the rods in kit/tornozelo.js, open the simulator, and tell me how the foot moves differently. Undo the change when you’re done.</pre>
+<pre id="pedidoTxt">Read the https://github.com/inematds/mexa-o-pe-do-robo repository, including the README and the kit/tornozelo.js file. Explain in plain language how two motors in the robot’s lower leg move its foot. Use an everyday example. Wait for my approval before you install or change anything. Once I approve, download the kit to a folder of mine, run the tests, and show me that they passed. Then help me try an experiment. Change the distance between the rods in kit/tornozelo.js, open the simulator, and tell me how the foot moves differently. Undo the change at the end.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Just want to see how it works?</h3><p class="mut">Open the <a href="../../kit/?lang=en">simulator in your browser</a>. The whole kit runs there.</p></div>
-<div class="bloco"><h3>Where can you download it?</h3><p class="mut">You can get the kit directly from <a href="https://github.com/inematds/mexa-o-pe-do-robo" target="_blank" rel="noopener">github.com/inematds/mexa-o-pe-do-robo</a>. It runs without an installer.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/inematds/mexa-o-pe-do-robo/blob/main/README.en.md" target="_blank" rel="noopener">README</a> lists the commands and files. To build it from scratch, see the <a href="https://github.com/inematds/mexa-o-pe-do-robo/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Just want to see how it works without installing anything?</h3><p class="mut">Use the <a href="../../kit/?lang=en">simulator in your browser</a>. It includes the whole kit.</p></div>
+<div class="bloco"><h3>Where can I download it?</h3><p class="mut">You don’t need an installer. All the project files are at <a href="https://github.com/inematds/mexa-o-pe-do-robo" target="_blank" rel="noopener">github.com/inematds/mexa-o-pe-do-robo</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">You’ll find the commands in the <a href="https://github.com/inematds/mexa-o-pe-do-robo/blob/main/README.en.md" target="_blank" rel="noopener">README</a>, the project’s instruction sheet. To build it from scratch, follow the full step-by-step <a href="https://github.com/inematds/mexa-o-pe-do-robo/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
 <section id="video" data-gv-secao hidden><div class="wrap">
 <p class="kicker">Videos</p>
 <h2>See the project in action</h2>
+
+
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
 
@@ -554,12 +571,12 @@
 <p class="kicker">Measured</p>
 <h2>Verified with tests and sources</h2>
 <div class="numeros">
-<div class="numero"><b>10 out of 10</b><span>automated tests passed on December 22, 2026. One checks that the rod stays the same length.</span></div>
-<div class="numero"><b>961</b><span>combinations of the two motors were tested. The foot responded to every combination.</span></div>
-<div class="numero"><b>50% each</b><span>is how much of the load at the tip of the foot each motor carries in this model.</span></div>
-<div class="numero"><b>2025</b><span>is the year of the survey that lists robots with this type of ankle.</span></div>
+<div class="numero"><b>11 of 11</b><span>automated tests passed on December 22, 2026. One checks that the rod never changes length.</span></div>
+<div class="numero"><b>961</b><span>combinations of the two motors were tested. The foot responds to every combination.</span></div>
+<div class="numero"><b>50% and 50%</b><span>is how the two motors share the load at the tip when the foot is flat in this model. Tilt the foot and the split changes.</span></div>
+<div class="numero"><b>2025</b><span>is the year of the survey that lists the robots with this type of ankle.</span></div>
 </div>
-<p class="sub fonte">Sources include <a href="https://humanoid.guide/parallel-ankle-mechanisms-humanoid-robots/" target="_blank" rel="noopener">Humanoid Guide</a> and the <a href="https://arxiv.org/pdf/2509.16469" target="_blank" rel="noopener">2025 study</a> it cites. Both are in English. The tests are in the kit’s tests folder.</p>
+<p class="sub fonte">Sources: <a href="https://humanoid.guide/parallel-ankle-mechanisms-humanoid-robots/" target="_blank" rel="noopener">Humanoid Guide</a> and the <a href="https://arxiv.org/pdf/2509.16469" target="_blank" rel="noopener">2025 study</a> it cites, both in English. Tests: the kit’s tests folder.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -573,6 +590,8 @@
 <details><summary>Can I use it in class?</summary><p>Yes. Try splitting the class into groups. Show them the ramp and see which group gets the sole flat against it first, without tapping "Mostrar a resposta".</p></details>
 </div>
 </div></div></section>
+
+
 
 <section class="fecho"><div class="wrap">
 <h2>Would you have a two-legged robot walking around your home?</h2>

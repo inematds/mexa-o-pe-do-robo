@@ -48,3 +48,7 @@ test('carga na ponta do pé: os dois motores dividem igual', () => {
 test('motor na canela pesa menos no balanço da perna do que no tornozelo', () => {
   assert.ok(T.inerciaMotores(1, false) < T.inerciaMotores(1, true));
 });
+test('com o pé inclinado de lado, a carga deixa de ser meio a meio', () => {
+  const p = T.pePara(g(25), g(-25)), e = T.esforco(p.ponta, p.lado, 1, 0).map(Math.abs), t = e[0] + e[1];
+  assert.ok(Math.abs(e[0] / t - 0.5) > 0.03);
+});

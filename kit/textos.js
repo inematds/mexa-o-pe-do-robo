@@ -39,7 +39,7 @@ var TEXTOS = {
   "cPeso": "Esforço para balançar a perna",
   "notaPeso": "Só o peso dos dois motores, com as medidas de exemplo deste simulador. Quanto mais embaixo o motor, mais difícil balançar a perna.",
   "cForca": "Quem segura o peso na ponta do pé",
-  "forcaP": "Os dois motores dividem a carga.",
+  "forcaP": "Com o pé reto, cada motor segura metade. Inclinou o pé, a divisão muda.",
   "forcaS": "Um motor segura tudo sozinho.",
   "fParado": "Os motores estão na canela, não no pé",
   "fEmpurra": "Os dois empurram: a ponta desce",
@@ -49,7 +49,8 @@ var TEXTOS = {
   "fSerial": "Um motor em cada eixo, lá embaixo",
   "fAlvo": "Como deixar a sola igual à rampa?",
   "fVenceu": "A sola inteira apoiou",
-  "aviso": "Modelo simplificado para entender a ideia. As medidas são de exemplo, não de um robô real. Em outro robô, com as hastes atrás do tornozelo, empurrar pode fazer a ponta subir."
+  "aviso": "Modelo simplificado para entender a ideia. As medidas são de exemplo, não de um robô real. Em outro robô, com as hastes atrás do tornozelo, empurrar pode fazer a ponta subir.",
+  "fUm": "Só um motor girou: a ponta e o lado mexem juntos"
  },
  "en": {
   "nome": "Move the robot's foot",
@@ -90,7 +91,7 @@ var TEXTOS = {
   "cPeso": "Effort to swing the leg",
   "notaPeso": "Only the weight of the two motors counts, using the simulator's sample dimensions. The lower the motor, the harder it is to swing the leg.",
   "cForca": "What supports the weight at the toe",
-  "forcaP": "Both motors share the load.",
+  "forcaP": "When the foot is level, each motor supports half the load. Tilt the foot and the load shifts.",
   "forcaS": "One motor carries the whole load.",
   "fParado": "The motors are in the shin, not in the foot",
   "fEmpurra": "Both push: the toe goes down",
@@ -100,7 +101,8 @@ var TEXTOS = {
   "fSerial": "One motor on each axis down at the ankle",
   "fAlvo": "How can you match the sole to the ramp?",
   "fVenceu": "The whole sole rests on the ramp",
-  "aviso": "A simplified model to show the idea. The dimensions are examples, not measurements of a real robot. On a different robot with rods behind the ankle, pushing can raise the toe."
+  "aviso": "A simplified model to show the idea. The dimensions are examples, not measurements of a real robot. On a different robot with rods behind the ankle, pushing can raise the toe.",
+  "fUm": "Only one motor turned: the toe and the side move together"
  },
  "es": {
   "nome": "Mueve el pie del robot",
@@ -141,7 +143,7 @@ var TEXTOS = {
   "cPeso": "Esfuerzo para balancear la pierna",
   "notaPeso": "Solo cuenta el peso de los dos motores, con las medidas de ejemplo del simulador. Cuanto más abajo esté el motor, más cuesta balancear la pierna.",
   "cForca": "Quién sostiene el peso en la punta del pie",
-  "forcaP": "Los dos motores se reparten la carga.",
+  "forcaP": "Con el pie nivelado, cada motor soporta la mitad de la carga. Al inclinar el pie, cambia el reparto.",
   "forcaS": "Un solo motor soporta toda la carga.",
   "fParado": "Los motores están en la espinilla, no en el pie",
   "fEmpurra": "Los dos empujan: la punta baja",
@@ -151,6 +153,7 @@ var TEXTOS = {
   "fSerial": "Un motor en cada eje, ahí abajo",
   "fAlvo": "¿Cómo alinear la planta con la rampa?",
   "fVenceu": "Toda la planta quedó apoyada",
-  "aviso": "Modelo simplificado para entender la idea. Las medidas son de ejemplo y no corresponden a un robot real. En otro robot, con las varillas detrás del tobillo, empujar puede hacer que la punta suba."
+  "aviso": "Modelo simplificado para entender la idea. Las medidas son de ejemplo y no corresponden a un robot real. En otro robot, con las varillas detrás del tobillo, empujar puede hacer que la punta suba.",
+  "fUm": "Solo giró un motor: la punta y el lateral se mueven a la vez"
  }
 };

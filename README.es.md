@@ -27,7 +27,7 @@ No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, de
 | # | Paso | Comando / qué sucede | Quién |
 |---|---|---|---|
 | 1 | Descargar | `git clone https://github.com/inematds/mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
-| 2 | Verificar el cálculo | `node --test tests/tornozelo.test.js` → 10 pruebas superadas | ⚙️ |
+| 2 | Verificar el cálculo | `node --test tests/tornozelo.test.js` → 11 pruebas superadas | ⚙️ |
 | 3 | Abrir | abrir `kit/index.html` en el navegador (sin necesidad de servidor) | 🧠 |
 | 4 | Experimentar | cambiar una medida en `G`, en `kit/tornozelo.js`, y recargar la página | 🧠 |
 | 5 | Publicar | `git push` → GitHub Pages publica automáticamente (`.github/workflows/pages.yml`) | ⚙️ |
@@ -42,7 +42,7 @@ Para usar el simulador solo necesitas un navegador. Para ejecutar las pruebas ne
 | `kit/simulador.js` | el dibujo en 3D en el canvas, los controles, el reto y las demostraciones |
 | `kit/textos.js` | los textos en PT, EN y ES |
 | `kit/index.html` | la página |
-| `tests/tornozelo.test.js` | 10 pruebas de pie recto, punta, inclinación lateral, simetría, ida y vuelta, 961 combinaciones, varilla rígida, reparto de la carga y peso |
+| `tests/tornozelo.test.js` | 11 pruebas de pie recto, punta, inclinación lateral, simetría, ida y vuelta, 961 combinaciones, varilla rígida, reparto de la carga y peso |
 
 **Direcciones listas para usar** (`kit/index.html?…`): `lang=pt|en|es` · `modo=serial` · `a=25&b=-25` (grados de los motores) · `vista=iso|frente|lado` · `demo=ponta|lado|mistura|rampa|serial` · `desafio=1` (inicia el reto) o `2` (muestra la respuesta) · `limpo=1` (solo el dibujo) · `frase=0` · `rotulo=0`.
 

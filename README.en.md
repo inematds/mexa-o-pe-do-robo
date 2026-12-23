@@ -27,7 +27,7 @@ Wait for my approval before installing or changing anything. Once I approve, dow
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
 | 1 | Download | `git clone https://github.com/inematds/mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
-| 2 | Check the math | `node --test tests/tornozelo.test.js` → 10 tests pass | ⚙️ |
+| 2 | Check the math | `node --test tests/tornozelo.test.js` → 11 tests pass | ⚙️ |
 | 3 | Open | open `kit/index.html` in your browser (no server required) | 🧠 |
 | 4 | Experiment | change a dimension in `G` in `kit/tornozelo.js` and reload the page | 🧠 |
 | 5 | Publish | `git push` → GitHub Pages publishes automatically (`.github/workflows/pages.yml`) | ⚙️ |
@@ -42,7 +42,7 @@ The simulator runs in your browser. The tests require Node 18 or later and run w
 | `kit/simulador.js` | the 3D rendering on the canvas, the controls, the challenge, and the demos |
 | `kit/textos.js` | the text in Portuguese, English, and Spanish |
 | `kit/index.html` | the page |
-| `tests/tornozelo.test.js` | 10 tests covering the neutral foot position, toe tilt, sideways tilt, mirroring, round trips, 961 combinations, rod rigidity, load sharing, and weight |
+| `tests/tornozelo.test.js` | 11 tests covering the neutral foot position, toe tilt, sideways tilt, mirroring, round trips, 961 combinations, rod rigidity, load sharing, and weight |
 
 **URL options** (`kit/index.html?…`) · `lang=pt|en|es` · `modo=serial` · `a=25&b=-25` (motor angles in degrees) · `vista=iso|frente|lado` · `demo=ponta|lado|mistura|rampa|serial` · `desafio=1` (start) or `2` (answer) · `limpo=1` (diagram only) · `frase=0` · `rotulo=0`.
 
