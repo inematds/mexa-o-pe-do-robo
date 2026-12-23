@@ -122,14 +122,14 @@
 
   /* ---------- textos e painéis ---------- */
   function n1(v) { var t = Math.abs(v) < 0.05 ? '0' : v.toFixed(1); return lang === 'en' ? t : t.replace('.', ','); }
-  function fraseDe(p) {
-    var P = p.ponta / GR, L = p.lado / GR;
+  function fraseDe() {
     if (S.alvo) return S.venceu ? X.fVenceu : X.fAlvo;
     if (S.serial) return X.fSerial;
-    if (Math.abs(S.a) < 3 && Math.abs(S.b) < 3) return X.fParado;
-    if (Math.abs(L) < 1.5) return P > 0 ? X.fEmpurra : X.fPuxa;
-    if (Math.abs(S.a) < 3 || Math.abs(S.b) < 3) return X.fUm;
-    if (S.a * S.b < 0 && Math.abs(P) < 2) return X.fOposto;
+    var a0 = Math.abs(S.a) < 0.5, b0 = Math.abs(S.b) < 0.5;
+    if (a0 && b0) return X.fParado;
+    if (a0 || b0) return X.fUm;
+    if (S.a * S.b > 0 && Math.abs(S.a - S.b) <= 3) return S.a > 0 ? X.fEmpurra : X.fPuxa;
+    if (S.a * S.b < 0 && Math.abs(S.a + S.b) <= 6) return X.fOposto;
     return X.fMistura;
   }
   function barra(nome, v, max, txt, cor) { return '<div class="barra"><span>' + nome + '</span><span><i style="width:' + Math.max(1, v / max * 100).toFixed(1) + '%;background:' + cor + '"></i></span><b>' + txt + '</b></div>'; }
@@ -147,7 +147,7 @@
     var e = S.serial ? [1, 0] : T.esforco(p.ponta, p.lado, 1, 0), s = Math.abs(e[0]) + Math.abs(e[1]);
     $('forca').innerHTML = barra(S.serial ? X.motorPonta : X.motor + ' A', Math.abs(e[0]) / s, 1, Math.round(Math.abs(e[0]) / s * 100) + '%', CA) + barra(S.serial ? X.motorLado : X.motor + ' B', Math.abs(e[1]) / s, 1, Math.round(Math.abs(e[1]) / s * 100) + '%', CB);
     $('notaForca').textContent = S.serial ? X.forcaS : X.forcaP;
-    $('frase').textContent = semFrase ? '' : fraseDe(p);
+    $('frase').textContent = semFrase ? '' : fraseDe();
     desenha();
   }
 

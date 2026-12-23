@@ -54,14 +54,14 @@ Place the origin at the ankle joint, with x pointing forward, y toward motor A, 
 
 **Prompt for the AI:** “Draw the leg on a 2D canvas without a library. Project the 3D points, render the faces from back to front, and draw the rods on top. Color motor A teal and motor B yellow, and label both motors. Dragging rotates the camera.”
 
-**Check:** Open `kit/index.html?a=25&b=25&vista=lado`. The toe should move down. With `b=-25&vista=frente`, the foot should tilt sideways.
+**Check:** Open `kit/index.html?lang=en&a=25&b=25&vista=lado`. The toe should move down. With `b=-25&vista=frente`, the foot should tilt sideways.
 
 ## Phase 4: challenge and comparison
 
 - **Challenge:** A ramp with the toe pitched up 12° and side A tilted down 9°. You succeed when both errors are below 1.5°. “Show the answer” uses `motoresPara`.
 - **Comparison:** A mode with one motor on each ankle axis. The comparison uses mass × squared distance from the knee for the motors only.
 
-**Check:** `?desafio=2` shows the green ramp.
+**Check:** `?lang=en&desafio=2` shows the green ramp.
 
 ## Phase 5: publishing
 

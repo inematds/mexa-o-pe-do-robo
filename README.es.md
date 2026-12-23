@@ -28,7 +28,7 @@ No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, de
 |---|---|---|---|
 | 1 | Descargar | `git clone https://github.com/inematds/mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
 | 2 | Verificar el cálculo | `node --test tests/tornozelo.test.js` → 11 pruebas superadas | ⚙️ |
-| 3 | Abrir | abrir `kit/index.html` en el navegador (sin necesidad de servidor) | 🧠 |
+| 3 | Abrir | abrir `kit/index.html?lang=es` en el navegador (sin necesidad de servidor) | 🧠 |
 | 4 | Experimentar | cambiar una medida en `G`, en `kit/tornozelo.js`, y recargar la página | 🧠 |
 | 5 | Publicar | `git push` → GitHub Pages publica automáticamente (`.github/workflows/pages.yml`) | ⚙️ |
 

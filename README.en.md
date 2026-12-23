@@ -28,7 +28,7 @@ Wait for my approval before installing or changing anything. Once I approve, dow
 |---|---|---|---|
 | 1 | Download | `git clone https://github.com/inematds/mexa-o-pe-do-robo && cd mexa-o-pe-do-robo` | 🧠 |
 | 2 | Check the math | `node --test tests/tornozelo.test.js` → 11 tests pass | ⚙️ |
-| 3 | Open | open `kit/index.html` in your browser (no server required) | 🧠 |
+| 3 | Open | open `kit/index.html?lang=en` in your browser (no server required) | 🧠 |
 | 4 | Experiment | change a dimension in `G` in `kit/tornozelo.js` and reload the page | 🧠 |
 | 5 | Publish | `git push` → GitHub Pages publishes automatically (`.github/workflows/pages.yml`) | ⚙️ |
 

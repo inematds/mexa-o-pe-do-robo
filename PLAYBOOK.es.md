@@ -54,14 +54,14 @@ El origen está en la articulación del tobillo. El eje x apunta hacia delante, 
 
 **Pedido para la IA:** «Dibuja la pierna en un canvas 2D sin usar bibliotecas: proyecta los puntos 3D, pinta las caras de atrás hacia delante y dibuja las varillas por encima. Usa verde agua para el motor A y amarillo para el motor B, y escribe el nombre de cada uno. Permite girar la cámara al arrastrar».
 
-**Comprueba:** abre `kit/index.html?a=25&b=25&vista=lado`. La punta debe bajar. Con `b=-25&vista=frente`, el pie debe inclinarse hacia un lado.
+**Comprueba:** abre `kit/index.html?lang=es&a=25&b=25&vista=lado`. La punta debe bajar. Con `b=-25&vista=frente`, el pie debe inclinarse hacia un lado.
 
 ## Fase 4: desafío y comparación
 
 - **Desafío:** una rampa con la punta 12° hacia arriba y el lado A 9° hacia abajo. Superas el desafío cuando ambos errores son inferiores a 1,5°. «Mostrar la respuesta» usa `motoresPara`.
 - **Comparación:** modo con un motor en cada eje del tobillo. Para comparar la inercia, se calcula, solo para los motores, la masa × el cuadrado de la distancia a la rodilla.
 
-**Comprueba:** `?desafio=2` muestra la rampa verde.
+**Comprueba:** `?lang=es&desafio=2` muestra la rampa verde.
 
 ## Fase 5: publicar
 
