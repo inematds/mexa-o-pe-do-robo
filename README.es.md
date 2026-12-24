@@ -21,6 +21,23 @@ Explícame con palabras sencillas cómo dos motores en la parte inferior de la p
 No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, descarga el kit, ejecuta las pruebas y muéstrame que se superaron.
 ```
 
+## Qué incluye el kit
+
+Este kit te ayuda a entender, moviendo los controles en la pantalla, cómo dos motores en la espinilla inclinan el pie de un robot sin ningún motor en el pie. Para eso, recibes lo siguiente:
+
+**El simulador**
+
+- **[Pierna de robot en la pantalla](kit/index.html)**: muestra la pierna en 3D e inclina el pie al instante, según giras los dos motores; puedes verla de frente y de lado.
+- **[Desafío de la rampa](kit/simulador.js)**: te pide dejar la planta del pie igual que la rampa, te dice cuántos grados faltan en la punta y en el lado y te muestra la respuesta si quieres.
+- **[Motor en la espinilla o en el tobillo](kit/simulador.js)**: compara el esfuerzo para balancear la pierna y cuánto peso sostiene cada motor, con medidas de ejemplo.
+- **[El cálculo del tobillo](kit/tornozelo.js)**: calcula la posición del pie a partir de los motores y también el camino inverso; las medidas de ejemplo están al principio, para que las cambies.
+
+**Qué más incluye**
+
+- **[Playbook: de cero al simulador](PLAYBOOK.es.md)**: enseña a rehacer el simulador en cinco fases, con pedidos listos para tu IA y una verificación en cada fase de construcción.
+- **[Pruebas del cálculo](tests/tornozelo.test.js)**: comprueba el cálculo con 11 pruebas, como pie recto, varilla que no se estira y respuesta en todo el rango de los controles.
+- **[Textos en tres idiomas](kit/textos.js)**: trae los textos del simulador en portugués, inglés y español, en un solo lugar, fácil de editar.
+
 ---
 
 ## El proceso, de principio a fin

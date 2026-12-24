@@ -21,6 +21,23 @@ Explain in plain language how two motors in the shin move the robot’s foot.
 Wait for my approval before installing or changing anything. Once I approve, download the kit, run the tests, and show me that they passed.
 ```
 
+## What’s in the kit
+
+This kit helps you understand, by adjusting controls on the screen, how two motors in the shin tilt a robot's foot without a motor in the foot itself. Here’s what you get:
+
+**The simulator**
+
+- **[Robot leg on the screen](kit/index.html)**: shows the leg in 3D and tilts the foot as soon as you turn the two motors; you can view it from the front and from the side.
+- **[Ramp challenge](kit/simulador.js)**: asks you to get the sole flat against the ramp, tells you how many degrees are left at the toes and at the side, and shows the answer if you want it.
+- **[Motor in the shin or at the ankle](kit/simulador.js)**: compares the effort it takes to swing the leg and how much of the weight each motor holds, using sample measurements.
+- **[The ankle math](kit/tornozelo.js)**: calculates the foot position from the motors and works the other way around too; the sample measurements sit at the top so you can change them.
+
+**What comes with it**
+
+- **[Playbook: from zero to simulator](PLAYBOOK.en.md)**: teaches you to rebuild the simulator in five phases, with ready-made prompts for your AI and a check in each build phase.
+- **[Math tests](tests/tornozelo.test.js)**: checks the math in 11 tests, such as a level foot, a rod that doesn't stretch, and an answer across the full range of the controls.
+- **[Text in three languages](kit/textos.js)**: provides the simulator text in Portuguese, English, and Spanish, all in one place and easy to edit.
+
 ---
 
 ## The process from start to finish

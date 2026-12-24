@@ -21,6 +21,23 @@ Me explique em linguagem simples como dois motores na canela mexem o pé do rob�
 Não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit, rode os testes e mostre que passaram.
 ```
 
+## O que vem no kit
+
+Este kit serve para você entender, mexendo na tela, como dois motores na canela inclinam o pé de um robô sem nenhum motor no pé. Para isso, você recebe:
+
+**O simulador**
+
+- **[Perna de robô na tela](kit/index.html)**: mostra a perna em 3D e inclina o pé na hora, conforme você gira os dois motores; dá para olhar de frente e de lado.
+- **[Desafio da rampa](kit/simulador.js)**: pede a sola igual à rampa, diz quantos graus faltam na ponta e no lado e mostra a resposta se você quiser.
+- **[Motor na canela ou no tornozelo](kit/simulador.js)**: compara o esforço para balançar a perna e quanto cada motor segura do peso, com medidas de exemplo.
+- **[A conta do tornozelo](kit/tornozelo.js)**: calcula a posição do pé pelos motores e o caminho inverso; as medidas de exemplo ficam no começo, para você trocar.
+
+**O que vem junto**
+
+- **[Playbook: do zero ao simulador](PLAYBOOK.md)**: ensina a refazer o simulador em cinco fases, com pedidos prontos para a sua IA e uma conferência em cada fase de construção.
+- **[Testes da conta](tests/tornozelo.test.js)**: confere a conta em 11 testes, como pé reto, haste que não estica e resposta em toda a faixa dos controles.
+- **[Textos em três idiomas](kit/textos.js)**: traz os textos do simulador em português, inglês e espanhol, num lugar só, fácil de editar.
+
 ---
 
 ## O processo, do início ao fim
