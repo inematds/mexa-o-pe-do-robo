@@ -21,6 +21,13 @@ Me explique em linguagem simples como dois motores na canela mexem o pé do rob�
 Não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit, rode os testes e mostre que passaram.
 ```
 
+## Quanto custa
+
+O guia, o simulador e o kit são gratuitos, sem conta e sem cobrança por uso. Só entra IA se você quiser colar o pedido pronto no Claude Code ou no Codex: aí vale o plano que você já tem nessa ferramenta. Confira o preço no site oficial.
+
+- **🧠 IA:** É opcional. Explica o projeto, roda os testes e ajuda você a mudar uma medida ou a refazer o simulador. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O simulador, o desafio da rampa, a comparação dos motores e os 11 testes da conta. Tudo roda no seu computador ou celular, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para você entender, mexendo na tela, como dois motores na canela inclinam o pé de um robô sem nenhum motor no pé. Para isso, você recebe:

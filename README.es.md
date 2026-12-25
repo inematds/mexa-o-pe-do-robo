@@ -21,6 +21,13 @@ Explícame con palabras sencillas cómo dos motores en la parte inferior de la p
 No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, descarga el kit, ejecuta las pruebas y muéstrame que se superaron.
 ```
 
+## Cuánto cuesta
+
+La guía, el simulador y el kit son gratuitos, sin cuenta y sin cobro por uso. Solo entra la IA si quieres pegar el pedido listo en Claude Code o en Codex: ahí vale el plan que ya tienes en esa herramienta. Revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Es opcional. Explica el proyecto, corre las pruebas y te ayuda a cambiar una medida o a rehacer el simulador. Eso gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** El simulador, el desafío de la rampa, la comparación de los motores y las 11 pruebas del cálculo. Todo corre en tu computadora o celular, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a entender, moviendo los controles en la pantalla, cómo dos motores en la espinilla inclinan el pie de un robot sin ningún motor en el pie. Para eso, recibes lo siguiente:

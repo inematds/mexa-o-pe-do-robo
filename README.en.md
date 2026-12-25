@@ -21,6 +21,13 @@ Explain in plain language how two motors in the shin move the robot’s foot.
 Wait for my approval before installing or changing anything. Once I approve, download the kit, run the tests, and show me that they passed.
 ```
 
+## How much it costs
+
+The guide, the simulator, and the kit are free, with no account and no usage fees. AI only comes in if you want to paste the ready-made prompt into Claude Code or Codex: in that case, the plan you already have for that tool applies. Check the price on the official website.
+
+- **🧠 AI:** It's optional. It explains the project, runs the tests, and helps you change a measurement or rebuild the simulator. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The simulator, the ramp challenge, the motor comparison, and the 11 tests of the math. Everything runs on your computer or phone, without using any AI.
+
 ## What’s in the kit
 
 This kit helps you understand, by adjusting controls on the screen, how two motors in the shin tilt a robot's foot without a motor in the foot itself. Here’s what you get:
